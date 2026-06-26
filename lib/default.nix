@@ -2,6 +2,11 @@
 inputs.nixpkgs.lib.extend (
   _final: prev: {
     maintainers = prev.maintainers // {
+      ArthurHeymans = {
+        github = "ArthurHeymans";
+        githubId = 15137817;
+        name = "Arthur Heymans";
+      };
       ak2k = {
         github = "ak2k";
         githubId = 19240940;
